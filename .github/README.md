@@ -13,12 +13,11 @@ They are authoring guidance, not application dependencies or executable permissi
 | Engineering | NestJS, TanStack Query, Playwright, Vercel React | Pinned refs and folder hashes in [skills lock](../skills-lock.json) |
 | Superpowers | All 15 skills at the pinned revision, including planning, review, TDD, debugging, and verification | Pinned refs and hashes in skills lock |
 | PM Skills selection | New-product assumptions, prioritization, experiments, interview script/synthesis, competitors, market segments/sizing, personas | Pinned refs and hashes in skills lock |
-| Project workflow (this repository) | `start-project`, `next-slice`, `verify-slice` | `.github/skills/` and `.github/prompts/`, MIT under the repository [LICENSE](../LICENSE); edit freely |
+| Project workflow (this repository) | `start-project`, `next-slice`, `verify-slice` | `.github/skills/`, MIT under the repository [LICENSE](../LICENSE); edit freely |
 
-Each project workflow has a skill with the full steps and a prompt file that runs it as a
-chat command: `/start-project`, `/next-slice`, and `/verify-slice` in VS Code. The prompt
-files only point to the skills, so change the steps in the skill. Agents that do not read
-`.github/prompts/` can use the skill by name.
+Each project workflow is a skill that runs as a chat command: `/start-project`,
+`/next-slice`, and `/verify-slice` in VS Code. Agents without slash commands can use the
+skill by name.
 
 Copilot reads `.github/skills` and `.agents/skills` where supported. Reload the client and
 verify discovery if skills do not appear. Agent definitions are available but do not grant

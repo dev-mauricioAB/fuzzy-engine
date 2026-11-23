@@ -29,5 +29,5 @@ That file is the canonical rule set; read it in full before working. Then read:
 Skills live in `.github/skills/` and `.agents/skills/`. Each folder has a `SKILL.md`
 describing when to use it. Start with `start-project`, `next-slice`, and `verify-slice`
 for the project workflow, and the `speckit-*` skills for feature specs, plans, and tasks.
-In VS Code, `.github/prompts/` exposes the workflow skills as `/start-project`,
-`/next-slice`, and `/verify-slice`.
+In VS Code, the workflow skills run as `/start-project`, `/next-slice`, and
+`/verify-slice`.

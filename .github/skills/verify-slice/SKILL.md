@@ -1,6 +1,7 @@
 ---
 name: verify-slice
 description: Verify a finished slice or change against its spec, plan, and tasks, and produce an evidence report. Use before claiming work is done, before a pull request, or when the user asks "is this done?", "verify", or "what did we actually check?".
+argument-hint: Optional task IDs or feature folder to verify
 ---
 
 # Verify slice
@@ -11,8 +12,9 @@ in this session.
 
 ## Steps
 
-1. Identify the scope: the task IDs, the feature folder under `specs/`, and the changed
-   files from `git status` and `git diff`.
+1. Identify the scope: the task IDs or feature folder the user named (or the current diff
+   if none), the feature folder under `specs/`, and the changed files from `git status`
+   and `git diff`.
 2. Re-read the acceptance criteria for those tasks in `spec.md` and `tasks.md`. Make a
    checklist with one line per criterion.
 3. Run the checks that exist in `package.json` scripts and apply to the changed packages,

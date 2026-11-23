@@ -1,6 +1,7 @@
 ---
 name: start-project
 description: Start a new project from the Fuzzy Engine template. Use when the user wants to begin a new app, landing page, or service from this foundation, choose a profile, or create PRODUCT.md before any specification or scaffolding.
+argument-hint: Describe the product idea in your own words
 ---
 
 # Start a project
@@ -13,7 +14,8 @@ confirmed facts. Do not scaffold, install packages, or write application code he
 1. Read `.specify/memory/constitution.md`, `README.md`, and `docs/start-a-project.md`.
    Check whether `PRODUCT.md` already exists. If it does, continue from its open questions
    instead of starting over.
-2. Ask the user for the product idea in their words. Then pick a profile with them using
+2. Use the product idea the user gave with the command, or ask for it in their words.
+   Then pick a profile with them using
    the table in `README.md`. Read only the selected `profiles/<name>/README.md`.
 3. Use the `ask_user` tool (or ask in plain text if the client has no form tool) for the
    brief's material unknowns. Ask in small groups, most decisive first:

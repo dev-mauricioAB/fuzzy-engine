@@ -39,7 +39,7 @@
 - Project workflow: `.github/skills/start-project` for a new project and `PRODUCT.md`,
   `.github/skills/next-slice` for one approved slice at a time, and
   `.github/skills/verify-slice` for evidence before a completion claim or pull request.
-  Users run them as `/start-project`, `/next-slice`, and `/verify-slice` from `.github/prompts/`.
+  Users run them as `/start-project`, `/next-slice`, and `/verify-slice` slash commands.
 - UI/design: `.github/skills/impeccable/SKILL.md` and relevant playbook; follow
   `.github/instructions/frontend.instructions.md`. Use the Windows `.cmd` launcher on Windows.
 - Prose/UI copy: `.agents/skills/humanizer/SKILL.md` and writing instructions.

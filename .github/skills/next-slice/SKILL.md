@@ -1,12 +1,15 @@
 ---
 name: next-slice
 description: Pick and implement the next task or vertical slice from an approved Spec Kit tasks.md using test-first delivery. Use when the user says "next slice", "next task", "continue implementation", or asks to build the next approved story.
+argument-hint: Optional feature folder or task IDs, for example specs/001-signup T012
 ---
 
 # Next slice
 
 Implement one approved slice, then stop for review. This skill does not replace
 `/speckit-implement`; use it when the user wants a smaller, reviewed step at a time.
+If the user names a feature folder or task IDs, use that scope. Otherwise pick the next
+ready task.
 
 ## Preconditions
 
